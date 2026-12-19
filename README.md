@@ -1,4 +1,5 @@
-```
+> windlively@github:~$ code build anything
+```plaintext
                                                 .    *       ╭───╮
           .               *         .        +            ───( · )───
                 ▲                                            ╰───╯
@@ -21,3 +22,4 @@
 │   │ │ │ │ ├─╯    │ │ │ │ │ │ │ │    ╭─┤ │ │ ╰─┤  │  │ │ │ │ │ ╰─┤
 ╰── ╰─╯ ╰─┘ ╰──    └─╯ ╰─┘ ╵ ╰ ╰─┘    ╰─┘ ╵ ╵ ──╯  ╰─ ╵ ╵ ╵ ╵ ╵ ──╯ ▪
 ```
+> ✔ build succeeded — anything is possible ▌
